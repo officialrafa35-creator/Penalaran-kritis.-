@@ -1,1 +1,0 @@
-# Penalaran-kritis.-
